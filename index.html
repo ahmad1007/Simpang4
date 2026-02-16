@@ -1,32 +1,68 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Penginapan Simpang Empat - Penginapan nyaman, bersih, dan terjangkau di lokasi strategis Simpang Empat"
+    />
+    <meta
+      name="keywords"
+      content="penginapan, hotel, simpang empat, banjar, kamar, menginap"
+    />
     <title>Penginapan Simpang Empat - Nyaman & Terjangkau</title>
-    <link rel="stylesheet" href="style.css" />
+
+    <!-- Preconnect untuk performa -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Fonts -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
     <!-- Header -->
-    <header>
+    <header id="header">
       <div class="container">
         <div class="logo">
           <i class="fas fa-bed"></i>
           <h1>Penginapan Simpang Empat</h1>
         </div>
-        <nav>
-          <a href="#beranda">Beranda</a>
-          <a href="#tentang">Tentang</a>
-          <a href="#kamar">Kamar</a>
-          <a href="#fasilitas">Fasilitas</a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobileMenuToggle"
+          class="mobile-menu-toggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+          <span class="hamburger"></span>
+        </button>
+
+        <nav id="mainNav" class="main-nav">
+          <a href="#beranda" class="nav-link active">Beranda</a>
+          <a href="#tentang" class="nav-link">Tentang</a>
+          <a href="#kamar" class="nav-link">Kamar</a>
+          <a href="#fasilitas" class="nav-link">Fasilitas</a>
           <a href="#kontak" class="btn-pesan">Pesan Sekarang</a>
         </nav>
       </div>
@@ -52,6 +88,7 @@
             <img
               src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800"
               alt="Penginapan"
+              loading="lazy"
             />
           </div>
           <div class="tentang-text">
@@ -90,11 +127,15 @@
       <div class="container">
         <h2 class="judul-section">Pilihan Kamar</h2>
         <div class="kamar-grid">
-          <div class="kamar-card">
-            <img
-              src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600"
-              alt="Kamar Standar"
-            />
+          <div class="kamar-card room-card">
+            <div class="kamar-img">
+              <img
+                src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600"
+                alt="Kamar Standar"
+                loading="lazy"
+              />
+              <span class="badge">Populer</span>
+            </div>
             <div class="kamar-info">
               <h3>Kamar Standar</h3>
               <p class="harga">Rp 150.000<span>/malam</span></p>
@@ -108,11 +149,16 @@
             </div>
           </div>
 
-          <div class="kamar-card">
-            <img
-              src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600"
-              alt="Kamar Family"
-            />
+
+        <div class="kamar-card room-card">
+            <div class="kamar-img">
+              <img
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600"
+                alt="Kamar Family"
+                loading="lazy"
+              />
+              <span class="badge">Best Value</span>
+            </div>
             <div class="kamar-info">
               <h3>Kamar Family</h3>
               <p class="harga">Rp 250.000<span>/malam</span></p>
@@ -126,11 +172,39 @@
             </div>
           </div>
 
-          <div class="kamar-card">
-            <img
-              src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=600"
-              alt="Kamar VIP"
-            />
+
+
+          <div class="kamar-card room-card">
+            <div class="kamar-img">
+              <img
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600"
+                alt="Kamar Family"
+                loading="lazy"
+              />
+              <span class="badge">Best Value</span>
+            </div>
+            <div class="kamar-info">
+              <h3>Kamar Family</h3>
+              <p class="harga">Rp 250.000<span>/malam</span></p>
+              <ul>
+                <li><i class="fas fa-bed"></i> 2 Bed Double</li>
+                <li><i class="fas fa-bath"></i> Kamar Mandi Dalam</li>
+                <li><i class="fas fa-fan"></i> AC & TV</li>
+                <li><i class="fas fa-users"></i> Max 4 Orang</li>
+              </ul>
+              <a href="#kontak" class="btn-pilih">Pilih Kamar</a>
+            </div>
+          </div>
+
+          <div class="kamar-card room-card">
+            <div class="kamar-img">
+              <img
+                src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=600"
+                alt="Kamar VIP"
+                loading="lazy"
+              />
+              <span class="badge premium">Premium</span>
+            </div>
             <div class="kamar-info">
               <h3>Kamar VIP</h3>
               <p class="harga">Rp 350.000<span>/malam</span></p>
@@ -152,38 +226,35 @@
       <div class="container">
         <h2 class="judul-section">Fasilitas Kami</h2>
         <div class="fasilitas-grid">
-          <div class="fasilitas-item">
-            <i class="fas fa-wifi"></i>
+          <div class="fasilitas-item facility-item">
+            <div class="icon-wrapper">
+              <i class="fas fa-wifi"></i>
+            </div>
             <h4>WiFi Gratis</h4>
-            <p>Internet cepat di seluruh area</p>
+            <p>Internet cepat di seluruh area penginapan</p>
           </div>
-          <div class="fasilitas-item">
-            <i class="fas fa-car"></i>
+          <div class="fasilitas-item facility-item">
+            <div class="icon-wrapper">
+              <i class="fas fa-car"></i>
+            </div>
             <h4>Parkir Luas</h4>
-            <p>Area parkir mobil & motor</p>
+            <p>Area parkir mobil & motor yang aman</p>
           </div>
-          <div class="fasilitas-item">
-            <i class="fas fa-utensils"></i>
+          <div class="fasilitas-item facility-item">
+            <div class="icon-wrapper">
+              <i class="fas fa-utensils"></i>
+            </div>
             <h4>Warung Kopi</h4>
-            <p>Tersedia makanan & minuman</p>
+            <p>Tersedia makanan & minuman 24 jam</p>
           </div>
-          <div class="fasilitas-item">
-            <i class="fas fa-concierge-bell"></i>
+          <div class="fasilitas-item facility-item">
+            <div class="icon-wrapper">
+              <i class="fas fa-concierge-bell"></i>
+            </div>
             <h4>Layanan 24 Jam</h4>
-            <p>Resepsionis siap melayani</p>
+            <p>Resepsionis siap melayani kapan saja</p>
           </div>
-          <div class="fasilitas-item">
-            <i class="fas fa-tshirt"></i>
-            <h4>Laundry</h4>
-            <p>Jasa cuci pakaian</p>
-          </div>
-          <div class="fasilitas-item">
-            <i class="fas fa-mosque"></i>
-            <h4>Mushola</h4>
-            <p>Tempat ibadah bersih</p>
-          </div>
-        </div>
-      </div>
+
     </section>
 
     <!-- Kontak -->
@@ -201,7 +272,7 @@
               <div>
                 <h4>Alamat</h4>
                 <p>
-                  Jl. Simpang Empat No. 123, Kec. Simpang Empat, Kab. Banjar
+                  Jl. Simpang Empat No. 123, Kec. Simpang Empat
                 </p>
               </div>
             </div>
@@ -210,7 +281,7 @@
               <i class="fas fa-phone"></i>
               <div>
                 <h4>Telepon / WhatsApp</h4>
-                <p>0812-3456-7890</p>
+                <p><a href="tel:081234567890">0812-3456-7890</a></p>
               </div>
             </div>
 
@@ -218,41 +289,114 @@
               <i class="fas fa-envelope"></i>
               <div>
                 <h4>Email</h4>
-                <p>simpangempat.penginapan@gmail.com</p>
+                <p>
+                  <a href="mailto:simpangempat.penginapan@gmail.com"
+                    >simpangempat.penginapan@gmail.com</a
+                  >
+                </p>
               </div>
             </div>
 
             <div class="jam-buka">
-              <h4><i class="far fa-clock"></i> Jam Buka</h4>
-              <p>Senin - Minggu: 24 Jam</p>
+              <h4><i class="far fa-clock"></i> Jam Operasional</h4>
+              <p><strong>Senin - Minggu:</strong> 24 Jam Nonstop</p>
+              <p>
+                <strong>Check-in:</strong> 14:00 WIB |
+                <strong>Check-out:</strong> 12:00 WIB
+              </p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-media">
+              <h4>Ikuti Kami</h4>
+              <div class="social-links">
+                <a href="#" aria-label="Facebook"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="#" aria-label="Instagram"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" aria-label="WhatsApp"
+                  ><i class="fab fa-whatsapp"></i
+                ></a>
+              </div>
             </div>
           </div>
 
           <div class="kontak-form">
             <h3>Form Pemesanan</h3>
-            <form>
-              <input type="text" placeholder="Nama Lengkap" required />
-              <input type="tel" placeholder="Nomor Telepon" required />
-              <select required>
-                <option value="">Pilih Tipe Kamar</option>
-                <option>Kamar Standar - Rp 150.000</option>
-                <option>Kamar Family - Rp 250.000</option>
-                <option>Kamar VIP - Rp 350.000</option>
-              </select>
-              <input type="date" placeholder="Tanggal Check-in" required />
-              <input
-                type="number"
-                placeholder="Jumlah Malam"
-                min="1"
-                required
-              />
-              <textarea
-                placeholder="Catatan Tambahan (opsional)"
-                rows="3"
-              ></textarea>
+            <form id="bookingForm">
+              <div class="form-group">
+                <input
+                  type="text"
+                  name="nama"
+                  placeholder="Nama Lengkap"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="tel"
+                  name="telepon"
+                  placeholder="Nomor Telepon (WhatsApp)"
+                  required
+                  pattern="[0-9]+"
+                />
+              </div>
+
+              <div class="form-group">
+                <select name="tipe" required>
+                  <option value="">Pilih Tipe Kamar</option>
+                  <option value="Standar">
+                    Kamar Standar - Rp 150.000/malam
+                  </option>
+                  <option value="Family">
+                    Kamar Family - Rp 250.000/malam
+                  </option>
+                  <option value="VIP">Kamar VIP - Rp 350.000/malam</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <input
+                    type="date"
+                    name="checkin"
+                    id="checkin"
+                    placeholder="Tanggal Check-in"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    type="number"
+                    name="malam"
+                    placeholder="Jumlah Malam"
+                    min="1"
+                    max="30"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <textarea
+                  name="catatan"
+                  placeholder="Catatan Tambahan (opsional)"
+                  rows="3"
+                ></textarea>
+              </div>
+
               <button type="submit" class="btn-submit">
                 <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
               </button>
+
+              <p class="form-note">
+                <i class="fas fa-info-circle"></i>
+                Kami akan mengarahkan Anda ke WhatsApp untuk konfirmasi
+                pemesanan
+              </p>
             </form>
           </div>
         </div>
@@ -262,11 +406,30 @@
     <!-- Footer -->
     <footer>
       <div class="container">
-        <p>&copy; 2026 Penginapan Simpang Empat. All Rights Reserved.</p>
-        <p class="alamat-footer">Jl. Simpang Empat No. 123 | 0812-3456-7890</p>
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="logo">
+              <i class="fas fa-bed"></i>
+              <h3>Penginapan Simpang Empat</h3>
+            </div>
+            <p>Istirahat nyaman di perjalanan Anda</p>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Kontak</h4>
+            <p><i class="fas fa-phone"></i> 0812-3456-7890</p>
+            <p><i class="fas fa-envelope"></i> info@simpangempat.com</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Penginapan Simpang Empat. All Rights Reserved.</p>
+          <p class="alamat-footer">Jl. Simpang Empat No. 123</p>
+        </div>
       </div>
     </footer>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
   </body>
 </html>
